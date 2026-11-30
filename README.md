@@ -79,3 +79,14 @@ Aunque son propuestas muy diferentes, ambas reflejan la idea de Manovich del ord
 - Studio Wayne McGregor. ABBA Voyage.
 
 - Trendell, A. (2022). ABBA Voyage’s creators on how it was made – and what’s next. NME
+
+
+## Licencia
+
+© 2026 Andrea Pérez Marcos
+
+Los textos originales de este repositorio se publican bajo la licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+
+Se permite compartir y adaptar el contenido, incluso para fines comerciales, siempre que se reconozca la autoría original y las adaptaciones se distribuyan bajo la misma licencia o una compatible.
+
+Las imágenes, logotipos, capturas y otros recursos de terceros mantienen sus respectivos derechos de autor y no están incluidos en esta licencia, salvo que se indique expresamente lo contrario.
