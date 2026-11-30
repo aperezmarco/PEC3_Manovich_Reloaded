@@ -9,7 +9,7 @@ Actividad: PEC3
 
 ## Introducción
 
-En **El software toma el mando**, Lev Manovich explica cómo el ordenador ha dejado de ser únicamente una herramienta para reproducir medios tradicionales y se ha convertido en un metamedio capaz de combinar diferentes tipos de contenidos, técnicas y lenguajes. Esta transformación ha dado lugar a nuevas formas de creación en las que los medios no se limitan a convivir, sino que se mezclan y se transforman para producir experiencias diferentes. A este proceso lo denomina hibridación.
+En **El software toma el mando**, *Lev Manovich* explica cómo el ordenador ha dejado de ser únicamente una herramienta para reproducir medios tradicionales y se ha convertido en un metamedio capaz de combinar diferentes tipos de contenidos, técnicas y lenguajes. Esta transformación ha dado lugar a nuevas formas de creación en las que los medios no se limitan a convivir, sino que se mezclan y se transforman para producir experiencias diferentes. A este proceso lo denomina hibridación.
 
 Es importante diferenciar la hibridación de la simple combinación multimedia. En una propuesta multimedia pueden coexistir imágenes, sonido, vídeo o texto sin que necesariamente cambien sus funciones originales. En cambio, en la hibridación estos elementos interactúan, intercambian técnicas y se reorganizan hasta dar lugar a una experiencia nueva. Por tanto, para analizar estos casos desde la perspectiva de Manovich no basta con identificar los medios utilizados, sino que debemos observar cómo se relacionan y qué nuevas posibilidades generan.
 
